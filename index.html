@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lunexa Style - A premium single-page eCommerce storefront for modern, high-end minimalist fashion and lifestyle collections. Discover curated refinement.">
+    <meta name="author" content="Lunexa Style">
+    
+    <!-- Open Graph SEO -->
+    <meta property="og:title" content="Lunexa Style | Premium Minimalist Fashion Storefront">
+    <meta property="og:description" content="Discover modern, high-end apparel and lifestyle accessories curated for the refined modern professional.">
+    <meta property="og:image" content="assets/hero_bg.png">
+    <meta property="og:type" content="website">
+    
+    <title>Lunexa Style | Premium Minimalist Fashion Storefront</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">LUNEXA STYLE</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#story" class="nav-link">Brand Story</a></li>
+                    <li><a href="#collections" class="nav-link">Collections</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="icon-btn search-toggle-btn" aria-label="Search">
+                    <i data-lucide="search"></i>
+                </button>
+                <button class="icon-btn cart-toggle-btn" aria-label="View Cart">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Mobile Menu">
+                    <i data-lucide="menu" id="mobileMenuIcon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <button class="close-search-btn" id="closeSearchBtn">
+            <i data-lucide="x"></i>
+        </button>
+        <div class="search-container">
+            <input type="text" placeholder="Search curated collections..." class="search-input" id="searchInput">
+            <div class="search-underline"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Banner Section -->
+        <section id="home" class="hero-section" style="background-image: linear-gradient(rgba(18, 18, 18, 0.5), rgba(18, 18, 18, 0.85)), url('assets/hero_bg.png');">
+            <div class="hero-content">
+                <span class="hero-subtitle">REFINED ESSENTIALS</span>
+                <h1 class="hero-title">The Art of Minimalist Tailoring</h1>
+                <p class="hero-description">Curating high-end clothing and accessories designed with meticulous craftsmanship, clean silhouettes, and timeless appeal for the modern lifestyle.</p>
+                <div class="hero-ctas">
+                    <a href="#collections" class="btn btn-primary">Explore Collections</a>
+                    <a href="https://wa.me/+1234567890?text=Hello%20Lunexa%20Style,%20I%20would%20like%20to%20chat%20with%20a%20stylist%20about%20your%20latest%20collection." target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                        <i data-lucide="message-square"></i> Chat with Stylist
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="scroll-text">Scroll Down</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Benefits Banner -->
+        <section class="benefits-section">
+            <div class="container benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i data-lucide="gem"></i>
+                    </div>
+                    <h3 class="benefit-title">Artisan Quality</h3>
+                    <p class="benefit-desc">Handcrafted fabrics sourced from sustainable premium heritage mills.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i data-lucide="package"></i>
+                    </div>
+                    <h3 class="benefit-title">Express Delivery</h3>
+                    <p class="benefit-desc">Free worldwide priority shipping on orders over $250.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <i data-lucide="scissors"></i>
+                    </div>
+                    <h3 class="benefit-title">Bespoke Fit</h3>
+                    <p class="benefit-desc">Complimentary customization consultation with our stylists.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Brand Story Section -->
+        <section id="story" class="story-section section-padding">
+            <div class="container story-grid">
+                <div class="story-image-column">
+                    <div class="story-img-wrapper scale-in-on-scroll">
+                        <img src="assets/prod_1.png" alt="Lunexa premium silk dress detail" class="story-img">
+                        <div class="story-img-overlay"></div>
+                    </div>
+                    <div class="story-floating-card">
+                        <span class="card-number">01</span>
+                        <span class="card-text">Tailored in Harmony with Nature</span>
+                    </div>
+                </div>
+                <div class="story-text-column">
+                    <span class="section-tag">OUR IDENTITY</span>
+                    <h2 class="section-title">Designed for Quiet Luxury</h2>
+                    <p class="story-paragraph">At Lunexa Style, we believe that garments should speak of elegance without screaming. Our collections discard loud branding in favor of impeccable fits, premium materials, and rich textures.</p>
+                    <p class="story-paragraph">Every stitch is placed deliberately. By prioritizing slow-fashion and premium sourcing, we make pieces that become permanent mainstays in your collection. Experience wardrobe refinement crafted for the modern discerning individual.</p>
+                    <div class="story-signature">
+                        <h4 class="sig-name">Lunexa Atelier</h4>
+                        <span class="sig-title">Established 2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Showcase Section -->
+        <section id="collections" class="collections-section section-padding">
+            <div class="container">
+                <div class="section-header-centered">
+                    <span class="section-tag">CURATED PIECES</span>
+                    <h2 class="section-title">The Seasonal Showcase</h2>
+                    <p class="section-subtitle">Meticulously designed statements of modern minimalist attire</p>
+                    
+                    <!-- Filters -->
+                    <div class="filter-tabs">
+                        <button class="filter-tab active" data-filter="all">All Items</button>
+                        <button class="filter-tab" data-filter="apparel">Apparel</button>
+                        <button class="filter-tab" data-filter="accessories">Accessories</button>
+                    </div>
+                </div>
+                
+                <!-- Product Grid -->
+                <div class="product-grid" id="productGrid">
+                    <!-- Products will be dynamically populated in JavaScript for maintainability, but styled statically. Here is the structure -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust-Building / Promotion banner -->
+        <section class="promo-banner-section">
+            <div class="promo-banner-content">
+                <h3 class="promo-title">The Bespoke Experience</h3>
+                <p class="promo-subtitle">Looking for custom tailoring, specific sizing, or special occasions?</p>
+                <a href="https://wa.me/+1234567890?text=Hello%20Lunexa%20Style,%20I'm%20interested%20in%20arranging%20a%20bespoke%20sizing%20consultation%20with%20your%20stylist." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-gold">
+                    <i data-lucide="phone-call"></i> Connect on WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header-centered">
+                    <span class="section-tag">TESTIMONIALS</span>
+                    <h2 class="section-title">Client Perspectives</h2>
+                    <p class="section-subtitle">What those who appreciate quiet luxury have to say about us.</p>
+                </div>
+                
+                <div class="testimonials-slider-container">
+                    <div class="testimonials-track" id="testimonialsTrack">
+                        <!-- Testimonial Cards -->
+                        <div class="testimonial-card active">
+                            <div class="stars">
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                            </div>
+                            <p class="testimonial-text">"The cut of the Silk Dress is absolutely flawless. It flows beautifully and the champagne hue is incredibly rich. Lunexa has redefined my wardrobe."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Seraphina Vance</span>
+                                <span class="author-role">Creative Director</span>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                            </div>
+                            <p class="testimonial-text">"The linen shirt is incredibly lightweight but structured. You can immediately feel the quality of the weaves. Delivery was prompt and beautifully packed."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">David Thorne</span>
+                                <span class="author-role">Architect</span>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="stars">
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                                <i data-lucide="star" class="fill-star"></i>
+                            </div>
+                            <p class="testimonial-text">"I ordered custom measurements via their WhatsApp styling channel. The stylist was very helpful, and the suit jacket fits as if it were bespoke."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Elena Rostova</span>
+                                <span class="author-role">Fashion Journalist</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="slider-controls">
+                        <button class="slider-btn prev-btn" id="prevTestimonial" aria-label="Previous Review">
+                            <i data-lucide="arrow-left"></i>
+                        </button>
+                        <div class="slider-dots" id="sliderDots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <button class="slider-btn next-btn" id="nextTestimonial" aria-label="Next Review">
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section section-padding">
+            <div class="container">
+                <div class="section-header-centered">
+                    <span class="section-tag">COMMON INQUIRIES</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Find answers to quick questions about sizing, tailoring, and order execution.</p>
+                </div>
+                
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>How do I order bespoke or custom-sized products?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>You can customize any piece by clicking the "Inquire via WhatsApp" buttons on our products. This connects you directly with a personal stylist who will collect your custom sizing requirements and guide you through the process.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>What materials do you use in your collections?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>We source only high-grade natural materials including raw Chinese silk, premium Belgian organic linen, fine Italian merino wool, and vegetable-tanned full-grain leather. All materials are ethically and sustainably produced.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>What are your shipping and delivery timelines?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Standard delivery takes 3-7 business days globally. Premium express courier delivery takes 1-3 business days. We provide free global shipping on all orders totaling over $250.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>What is your return and exchange policy?</span>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>We offer a complimentary 14-day return or exchange policy for all standard size items. Bespoke/custom-tailored garments are final sale but include complimentary adjustments if minor fit tuning is required.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Inquiry Form Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container contact-grid">
+                <div class="contact-info-column">
+                    <span class="section-tag">COMMUNICATION</span>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p class="contact-desc">We are always delighted to welcome inquiries about custom sizing, styling collaborations, or premium orders.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="detail-label">Direct Line / Stylist Chat</span>
+                                <a href="tel:+1234567890" class="detail-value">+1 (234) 567-890</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="detail-label">Email Inquiries</span>
+                                <a href="mailto:atelier@lunexastyle.com" class="detail-value">atelier@lunexastyle.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="detail-label">Lunexa Studio Address</span>
+                                <span class="detail-value">Avenue Montaigne 75008, Paris, France</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="wa-action-box">
+                        <h4 class="wa-box-title">Prefer Instant Messaging?</h4>
+                        <p class="wa-box-text">Chat with our styling assistant directly on WhatsApp for real-time order inquiries and fits.</p>
+                        <a href="https://wa.me/+1234567890?text=Hello%20Lunexa%20Style,%20I'm%20sending%20an%20inquiry%20regarding%20clothing%20fits." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+                            <i data-lucide="message-circle"></i> Open WhatsApp Chat
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-column">
+                    <div class="glass-form-container">
+                        <h3 class="form-title">Consultation Request</h3>
+                        <form id="inquiryForm" class="inquiry-form">
+                            <div class="form-group">
+                                <label for="clientName">Full Name</label>
+                                <input type="text" id="clientName" required placeholder="Enter your full name" class="form-input">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="clientEmail">Email Address</label>
+                                <input type="email" id="clientEmail" required placeholder="e.g. name@example.com" class="form-input">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="inquiryType">Interest Area</label>
+                                <select id="inquiryType" class="form-input form-select">
+                                    <option value="bespoke">Bespoke Fitting Consultation</option>
+                                    <option value="order">Existing Order Status</option>
+                                    <option value="customization">Material Customization</option>
+                                    <option value="collab">Styling Collaboration</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="clientMessage">Inquiry Details</label>
+                                <textarea id="clientMessage" rows="5" required placeholder="Describe what style, sizing, or items you are inquiring about..." class="form-input form-textarea"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">
+                                Submit Consultation Inquiry
+                            </button>
+                        </form>
+                        <div class="form-success-message" id="formSuccessMessage">
+                            <div class="success-icon-wrapper">
+                                <i data-lucide="check"></i>
+                            </div>
+                            <h4>Inquiry Successfully Logged</h4>
+                            <p>A stylist from the Lunexa Atelier will reach out to your email within 24 hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-column">
+                <span class="footer-logo">LUNEXA STYLE</span>
+                <p class="footer-tagline">Quiet refinement for modern living. Tailored elegance with ethically-sourced premium fabrics.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                        <i data-lucide="instagram"></i>
+                    </a>
+                    <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Pinterest">
+                        <i data-lucide="facebook"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter">
+                        <i data-lucide="twitter"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links-column">
+                <h4 class="footer-title">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#story">Brand Story</a></li>
+                    <li><a href="#collections">Curated Collections</a></li>
+                    <li><a href="#testimonials">Client Reviews</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links-column">
+                <h4 class="footer-title">Assistance</h4>
+                <ul class="footer-links">
+                    <li><a href="#contact">Contact Atelier</a></li>
+                    <li><a href="https://wa.me/+1234567890" target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
+                    <li><a href="#faq">Shipping Details</a></li>
+                    <li><a href="#faq">Returns & Adjustments</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter-column">
+                <h4 class="footer-title">Atelier Dispatch</h4>
+                <p class="newsletter-desc">Subscribe to receive exclusive access to early product launches and seasonal editorial lookbooks.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required class="newsletter-input" id="newsletterEmail">
+                    <button type="submit" class="newsletter-submit-btn" aria-label="Subscribe">
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+                </form>
+                <div class="newsletter-success" id="newsletterSuccess">
+                    <span>Thank you for subscribing to Lunexa Atelier.</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Lunexa Style Atelier. All rights reserved.</p>
+                <ul class="legal-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-overlay" id="cartDrawerOverlay"></div>
+        <div class="cart-drawer-panel">
+            <div class="cart-drawer-header">
+                <h3>Your Selection (<span id="cartCountTitle">0</span>)</h3>
+                <button class="close-cart-btn" id="closeCartBtn">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <div class="cart-drawer-items" id="cartItemsContainer">
+                <!-- Cart items dynamically rendered in JS -->
+                <div class="cart-empty-message" id="cartEmptyMessage">
+                    <i data-lucide="shopping-cart" class="empty-cart-icon"></i>
+                    <p>Your luxury collection is currently empty.</p>
+                    <a href="#collections" class="btn btn-secondary btn-sm close-cart-action">Start Selecting</a>
+                </div>
+            </div>
+            
+            <div class="cart-drawer-footer" id="cartDrawerFooter">
+                <div class="cart-totals">
+                    <span class="total-label">Subtotal</span>
+                    <span class="total-price" id="cartSubtotal">$0.00</span>
+                </div>
+                <p class="cart-notice">Exclusive complimentary priority delivery applied.</p>
+                <div class="cart-checkout-actions">
+                    <button class="btn btn-primary btn-block" id="btnCheckoutWhatsApp">
+                        <i data-lucide="message-circle"></i> Inquire Order via WhatsApp
+                    </button>
+                    <button class="btn btn-secondary btn-block btn-sm" id="btnCheckoutForm">
+                        Submit Direct Inquiry Form
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div class="quick-view-modal" id="quickViewModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="close-modal-btn" id="closeModalBtn">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-grid" id="modalGridContent">
+                <!-- Dynamically updated in app.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Widget -->
+    <a href="https://wa.me/+1234567890?text=Hello%20Lunexa%20Style,%20I%20have%20an%20inquiry%20about%20your%20products." target="_blank" rel="noopener noreferrer" class="floating-wa-widget" aria-label="Chat on WhatsApp">
+        <span class="wa-tooltip">Stylist Chat</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="wa-svg">
+            <!-- FontAwesome WhatsApp path -->
+            <path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+        </svg>
+    </a>
+
+    <!-- Custom JS script -->
+    <script src="app.js"></script>
+</body>
+</html>
